@@ -1,4 +1,4 @@
-# Lab 3
+# Labsheet 3
 
 ## Part 1 – Creating a Spring Boot Microservice
 
@@ -8,20 +8,20 @@
 ## Part 2 – Implementing REST APIs
 
 ```
-  cloudedesignwebgmail.com@sandeepas-MacBook-Air product-service % curl -X POST http://localhost:8080/api/products \
+  PS D:\Uni\CTSE\lab3-product-service> curl -X POST http://localhost:8080/api/products \
     -H "Content-Type: application/json" \
     -d '{"name":"Mouse","price":2500}'
   
   {"name":"Mouse","price":2500.0,"id":1}%                                                                                                                                         
-  cloudedesignwebgmail.com@sandeepas-MacBook-Air product-service % curl http://localhost:8080/api/products
+  PS D:\Uni\CTSE\lab3-product-service> curl http://localhost:8080/api/products
   
   [{"name":"Mouse","price":2500.0,"id":1}]%                                                                                                                                       
-  cloudedesignwebgmail.com@sandeepas-MacBook-Air product-service % curl http://localhost:8080/api/products/1
+  PS D:\Uni\CTSE\lab3-product-service> curl http://localhost:8080/api/products/1
   
   {"name":"Mouse","price":2500.0,"id":1}%                                                                                                                                         
-  cloudedesignwebgmail.com@sandeepas-MacBook-Air product-service % curl -X DELETE http://localhost:8080/api/products/1
+  PS D:\Uni\CTSE\lab3-product-service> curl -X DELETE http://localhost:8080/api/products/1
   
-  cloudedesignwebgmail.com@sandeepas-MacBook-Air product-service % curl http://localhost:8080/api/products
+  PS D:\Uni\CTSE\lab3-product-service> curl http://localhost:8080/api/products
   
   []%
 ```
